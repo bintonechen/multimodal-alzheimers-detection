@@ -1,0 +1,15 @@
+# Core Data Handling
+pandas
+numpy
+
+# Data Preprocessing & Machine Learning
+scipy
+scikit-learn
+xgboost
+
+# Deep Learning
+tensorflow
+
+# Visualization
+matplotlib
+seaborn
